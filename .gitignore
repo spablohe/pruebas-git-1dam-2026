@@ -1,0 +1,42 @@
+# Compilación y artefactos Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Build tools (si usas Maven o Gradle)
+target/
+build/
+.gradle/
+out/
+
+# Metadatos y carpetas de Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders/
+.externalToolBuilders/
+*.launch
+.project
+.classpath
+
+# Plugins habituales de Eclipse
+.apt_generated/
+.apt_generated_tests/
+.factorypath
+.springBeans
+.tern-project
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
